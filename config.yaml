@@ -1,0 +1,18 @@
+app:
+  host: "0.0.0.0"
+  port: 11000
+  debug: false
+  project_root: "backend/user_projects"
+
+llm:
+  provider: "mock" # gemini, openai, mock
+  api_key: ""
+
+image_gen:
+  provider: "mock" # nanobanana, mock
+
+comfyui:
+  url: "http://127.0.0.1:8188"
+
+kohya:
+  script_path: "path/to/train_network.py"

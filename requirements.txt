@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+pydantic
+aiofiles
+pyyaml
+httpx
+jinja2
+python-multipart
+websockets
+pytest
