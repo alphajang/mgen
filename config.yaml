@@ -1,0 +1,38 @@
+app:
+  # Debug mode is disabled by default. Enable only when troubleshooting.
+  debug: false
+  name: "MGen - Manhua Generator"
+
+paths:
+  # Base directory for all user project artifacts.
+  user_projects_dir: "user_projects"
+
+server:
+  # Avoid restricted ports; prefer 11000-20000.
+  host: "127.0.0.1"
+  port: 12000
+  cors_allow_origins:
+    - "http://127.0.0.1:12001"
+    - "http://localhost:12001"
+
+comfyui:
+  # ComfyUI default is 8188; can be changed here if needed.
+  enabled: false
+  host: "127.0.0.1"
+  port: 8188
+  workflow_template_path: "backend/resources/comfyui_workflow_template.json"
+
+kohya:
+  # Set these paths when running on the same machine with Kohya_ss installed.
+  enabled: false
+  train_network_py: ""
+  python_executable: ""
+
+assets:
+  # Default number of training images generated in Step 2.
+  training_image_count_default: 20
+  # User-defined trigger word to be inserted at the top of each tag txt.
+  trigger_word_default: "char_default"
+
+logging:
+  level: "INFO"
