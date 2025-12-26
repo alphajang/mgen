@@ -1,0 +1,66 @@
+# Manhua Generator Configuration
+
+# Server Configuration
+server:
+  host: "0.0.0.0"
+  port: 11000
+  debug: false
+
+# Frontend Configuration
+frontend:
+  port: 11001
+
+# LLM Configuration
+llm:
+  provider: "gemini"  # gemini, openai
+  gemini:
+    api_key: ""  # Set your API key
+    model: "gemini-pro"
+  openai:
+    api_key: ""  # Set your API key
+    model: "gpt-4"
+    base_url: "https://api.openai.com/v1"
+
+# Image Generation Configuration
+image_generation:
+  provider: "nanobanana"  # nanobanana, midjourney, dalle
+  nanobanana:
+    api_url: "http://localhost:7860"  # Nano Banana API endpoint
+    timeout: 300
+  midjourney:
+    api_key: ""
+  dalle:
+    api_key: ""
+
+# WD14 Tagger Configuration
+wd14_tagger:
+  enabled: true
+  model_path: ""  # Path to WD14 model, auto-download if empty
+  threshold: 0.35
+
+# Kohya_ss Training Configuration
+kohya_ss:
+  script_path: ""  # Path to train_network.py
+  default_epochs: 10
+  default_batch_size: 1
+  default_learning_rate: 0.0001
+  base_model_path: ""  # Path to base model
+
+# ComfyUI Configuration
+comfyui:
+  api_url: "http://localhost:8188"
+  workflow_template: "templates/manga_workflow.json"
+  output_dir: "user_projects/{project_id}/outputs"
+  lora_dir: "user_projects/{project_id}/models"
+
+# Project Storage Configuration
+storage:
+  base_path: "user_projects"
+  max_project_size_gb: 10
+
+# Logging Configuration
+logging:
+  level: "INFO"  # DEBUG, INFO, WARNING, ERROR
+  file: "logs/mgen.log"
+  max_bytes: 10485760  # 10MB
+  backup_count: 5
